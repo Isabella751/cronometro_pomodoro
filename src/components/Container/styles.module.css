@@ -1,0 +1,14 @@
+.container-fluid {
+    max-width: auto;
+}
+
+.container{
+    max-width: 90rem; /* 1 rem = 10px */
+    margin: 0 auto;
+    background-color: red;
+}
+
+.content {
+    margin: 3.2rem;
+    background-color: blue;
+}
