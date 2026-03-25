@@ -1,10 +1,10 @@
-import { Timer, TimerIcon } from 'lucide-react'
+import { TimerIcon } from 'lucide-react';
 import styles from './styles.module.css';
-type LogoProps = {
-    children: React.ReactNode;
-};
+
 export function Logo() {
-    return (<div>
-        <a href="#" ><TimerIcon /></a>
-    </div>)
+  return (
+    <div className = {styles.logo}>
+      <a className={styles.logoLink} href="#"><TimerIcon /><span>Cronometro</span></a>
+    </div>
+  );
 }
