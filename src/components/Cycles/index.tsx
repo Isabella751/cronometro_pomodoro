@@ -20,7 +20,7 @@ export function Cycles(){
                     <span className = {`
                     ${styles.cycleDot} ${styles.workTime}`}> </span>    
                     <span className = {`
-                    ${styles.cycleDot} ${styles.longBreaktime}`}> </span>   
+                    ${styles.cycleDot} ${styles.longBreakTime}`}> </span>   
                 </div> 
             </div> 
         </>
