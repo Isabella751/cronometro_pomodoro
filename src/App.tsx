@@ -11,6 +11,7 @@ import { DefaultButton } from "./components/DefaultButton";
 import { CirclePlay, CircleStop } from "lucide-react";
 import { Footer } from "./components/Footer";
 import { useState } from "react";
+import { MainTemplates } from "./templates/MainTemplates";
 export function App() {
   // aqui dá para criar variáveis e funções
   // é uma lista criando o número, e função setNumero e usando um useState com valor 0;
@@ -21,6 +22,7 @@ export function App() {
   }
   return (
     <>
+    <Heading><MainTemplates /></Heading>
     <Heading>
       Número: <span id='numero'>{numero}</span>
     </Heading>
